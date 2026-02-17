@@ -1,6 +1,6 @@
 <!-- ======================= HEADER ======================= -->
 
-<h1 align="center">Hi 👋, I'm Anurag Pandey</h1>
+<h1 align="center">Hi 👋, I'm Anurag Pandey (Techie Anurag)</h1>
 
 <h3 align="center">
 Full Stack MERN Developer | Software Engineer | REST API Specialist | JavaScript Engineer
