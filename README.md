@@ -255,9 +255,11 @@ Focused on building scalable, secure, and impactful digital products.
 
 # 🤝 Let's Connect
 
-🌐 Portfolio: https://anurag-pandey.vercel.app  
-💼 LinkedIn: https://www.linkedin.com/in/anurag-pandey-7b4502304  
-📧 Email: anurag.application799@gmail.com  
+ Portfolio: https://anurag-pandey.vercel.app/  
+ Email: anurag.application799@gmail.com  
+ LinkedIn: https://www.linkedin.com/in/anurag-pandey-7b4502304  
+ Instagram: https://www.instagram.com/logicluminaryanurag (@logicluminaryanurag)- Techie Anurag  
+ Twitter(X): https://x.com/Techie_Anurag_P
 
 ---
 
