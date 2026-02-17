@@ -145,9 +145,10 @@ Relevant Coursework: DSA, OOP, DBMS, SQL, Java, Computer Networks, SDLC
 
  Portfolio: https://anurag-pandey.vercel.app/  
  Email: anurag.application799@gmail.com  
- LinkedIn: https://www.linkedin.com/in/anurag-pandey-7b4502304  
- Instagram: https://www.instagram.com/logicluminaryanurag (@logicluminaryanurag)- Techie Anurag
- Twitter(X): https://x.com/Techie_Anurag_P
+ LinkedIn: https://www.linkedin.com/in/anurag-pandey-7b4502304    
+ Instagram: https://www.instagram.com/logicluminaryanurag (@logicluminaryanurag)- Techie Anurag  
+ Twitter(X): https://x.com/Techie_Anurag_P  
+ 
 ---
 
  Building scalable web applications with clean architecture and modern JavaScript technologies.
